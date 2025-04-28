@@ -18,7 +18,7 @@ image = { version = "0.25.1", default-features = false, optional = true }
 base64 = "0.21.5"
 async-trait = "0.1.77"
 smallvec = { version = "1.11.0", features = ["serde"]}
-tokio = { version = "1.32.0", features = ["full"] }
+tokio = { version = "1.43.1", features = ["full"] }
 tokio-util = "0.7.12"
 scc = { version = "1.8.3", features = ["serde"] }
 tokenizers = { version = "0.13.3", default-features = false, features = ["progressbar", "cli", "onig", "esaxx_fast"] }
